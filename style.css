@@ -17,7 +17,7 @@ body {
 .container {
     position: relative;
     width: 400px;
-    height: 605px;
+    height: 105px;
     background: #fff;
     padding: 28px 32px;
     overflow: hidden;
@@ -58,7 +58,7 @@ body {
     background: #dff6ff;
     border-radius: 50%;
     font-size: 22px;
-    transition: 0.4 ease;
+    transition: 0.4s ease;
 }
 
 .search-box button:hover {
